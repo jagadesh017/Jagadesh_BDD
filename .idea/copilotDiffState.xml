@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/loginPage (snapshot).feature">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/loginPage (snapshot).feature" />
+              <option name="originalContent" value="Feature: Crex Rankings page&#10;&#10;  Scenario: User can see the rankings page&#10;    Given I am on crex login page&#10;    When I click on rankings page link&#10;    Then I should be redirected to the rankings page&#10;    When I click on womens rankings page link&#10;    Then I should be redirected to the womens rankings page&#10;    And I should see the womens rankings page" />
+              <option name="updatedContent" value="Feature: Test Login Functionality&#10;&#10;  Scenario: Test Login Functionality&#10;    Given I am on the login page&#10;    When I enter valid credentials&#10;    Then I should be redirected to the dashboard" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
